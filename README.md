@@ -7,10 +7,11 @@ My notes, code, and practice work from the **Data Science & Analytics with GenAI
 | Status | Topic | Folder |
 |--------|-------|--------|
 | ✅ | SQL (MySQL): databases, tables, CRUD, filtering, sorting, grouping | [`SQL/`](SQL/) |
-| ⬜ | Excel | coming soon |
+| ✅ | Python | [`Python/`](Python/) |
+| ⬜ | NumPy and Pandas |
+| 🔄 | Excel (In process) | [`Excel/`](Excel/) |
 | ⬜ | Power BI | coming soon |
 | ⬜ | Tableau | coming soon |
-| 🔄 | Python (in progress) | [`Python/`](Python/) |
 | ⬜ | Machine Learning | coming soon |
 | ⬜ | Deep Learning (TensorFlow) | coming soon |
 | ⬜ | NLP and LLMs / GenAI | coming soon |
