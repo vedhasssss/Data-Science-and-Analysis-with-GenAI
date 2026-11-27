@@ -26,6 +26,10 @@ A collection of Jupyter notebooks covering Python from the basics to object-orie
 | 16 | `16_Zip_Operations_&_Enumerate.ipynb` | `zip()` and `enumerate()` |
 | 17 | `17_OOPs.ipynb` | Object-Oriented Programming: classes and objects |
 | 18 | `18_Inheritance.ipynb` | Inheritance in OOP |
+| 19 | `19_Regular_Expression.ipynb` | Regular Expressions |
+| 20 | `20_Web_Scraping.ipynb` | Web Scraping (Beautifulsoup , requests) |
+| 21 | `21_Railway_System.ipynb` | Full Railway System using inheritance, functions, Regular Expression, and more... |
+
 
 ## 🛠️ Requirements
 
@@ -59,7 +63,7 @@ A collection of Jupyter notebooks covering Python from the basics to object-orie
 ## 👤 Author
 
 **Vedhas Shinde**
-B.Sc. IT graduate | Python & web development
+B.Sc. IT graduate | Python 
 
 ---
 ⭐ If you find this helpful, feel free to star the repo!
