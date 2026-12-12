@@ -8,9 +8,9 @@ My notes, code, and practice work from the **Data Science & Analytics with GenAI
 |--------|-------|--------|
 | ✅ | SQL (MySQL): databases, tables, CRUD, filtering, sorting, grouping | [`SQL/`](SQL/) |
 | ✅ | Python | [`Python/`](Python/) |
-| ⬜ | NumPy and Pandas |
-| 🔄 | Excel (In process) | [`Excel/`](Excel/) |
-| ⬜ | Power BI | coming soon |
+| ⬜ | NumPy and Pandas | coming soon |
+| ✅ | Excel | [`Excel/`](Excel/) |
+| 🔄 | Power BI (In process) | coming soon |
 | ⬜ | Tableau | coming soon |
 | ⬜ | Machine Learning | coming soon |
 | ⬜ | Deep Learning (TensorFlow) | coming soon |
@@ -19,6 +19,7 @@ My notes, code, and practice work from the **Data Science & Analytics with GenAI
 ## What's Inside
 
 - **[SQL](SQL/)**: one file per lecture, each with comments explaining every command, plus a cheat sheet.
+- **[Excel](Excel/)**: D-Mart retail sales analysis workbook with formulas, pivot tables, dashboard, forecasting, and a README explaining it all.
 
 More folders will show up here as I cover each topic.
 
@@ -48,6 +49,9 @@ Data-Science-and-Analysis-with-GenAI/
 ├── Python/
 │   ├── README.md
 │   └── ...one file per lecture
+├── Excel/
+│   ├── README.md
+│   └── Dataset_Dmart.xlsx
 └── ...more topics soon
 ```
 
